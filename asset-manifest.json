@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hackathon/static/css/main.e6c13ad2.css",
+    "main.js": "/hackathon/static/js/main.4feaa5b4.js",
+    "index.html": "/hackathon/index.html",
+    "main.e6c13ad2.css.map": "/hackathon/static/css/main.e6c13ad2.css.map",
+    "main.4feaa5b4.js.map": "/hackathon/static/js/main.4feaa5b4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4feaa5b4.js"
+  ]
+}
